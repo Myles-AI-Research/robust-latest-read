@@ -1,5 +1,7 @@
 # How many updates can a softmax reader search?
 
+[简体中文](README.zh.md)
+
 A notification rule changes from email to text. Both entries are still in the file, separated from the question by many irrelevant edits. Can a model find the last valid rule if it can see the file only through noisy weighted averages?
 
 [Paper](paper.pdf) · [LaTeX source](paper.tex) · [Rebuild the PDF](BUILD.md) · [Lean coverage](PROOFS.md) · [Checksums](SHA256SUMS)
